@@ -8,6 +8,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class CsvStore {
+    private static final String HEADER = "id,name,score";
+
     public void save(Path path, List<Student> students) throws IOException {
         List<String> lines = new ArrayList<>();
         lines.add(HEADER);
